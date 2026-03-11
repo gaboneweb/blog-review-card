@@ -18,8 +18,10 @@
 
 body {
     font-family: 'Figtree', sans-serif, monospace;
-    display: grid;
-    place-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     min-height: 100vh;
     background-color: var(--yellow);
 }
@@ -27,7 +29,6 @@ body {
 .text-preset-1 {
     font: size 1.5rem;
     letter-spacing: 0px;
-
 }
 
 .text-preset-2 {
@@ -50,16 +51,19 @@ body {
     flex-direction: column;
 }
 
+main {
+    margin: 1rem;
+    max-width: 24rem;
+}
+
 .card {
     row-gap: 1.5rem;
-    max-width: 24rem;
     padding: 1.5rem;
-    margin: 1rem;
     background-color: var(--white);
     border-radius: 1.25rem;
     box-shadow: 8px 8px var(--gray-950);
 }
-ß
+
 .card-item {
     width: 100%;
 }
@@ -74,6 +78,10 @@ body {
 
 .category, .description,.author-name, .published {
     color: var(--gray-950);
+}
+
+.published, .title {
+    margin-bottom:  0.625rem;
 }
 
 .category{
@@ -109,3 +117,17 @@ body {
     cursor: pointer;
 }
 
+
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+.attribution ul{
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}

@@ -1,0 +1,111 @@
+@font-face {
+    font-family: 'Figtree';
+    src: url(../assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+
+:root {
+    --yellow : #F4D04E;
+    --gray-950 : #111111;
+    --gray-500 : #6B6B6B;
+    --white : #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Figtree', sans-serif, monospace;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    background-color: var(--yellow);
+}
+
+.text-preset-1 {
+    font: size 1.5rem;
+    letter-spacing: 0px;
+
+}
+
+.text-preset-2 {
+    font-size:  1rem;
+    letter-spacing: 0px;
+}
+
+.text-preset-3, .text-preset-3-bold {
+    font-size: 0.875rem;;
+    letter-spacing: 0px;
+}
+
+.text-preset-3-bold , .text-preset-1{
+    font-weight: bold;
+}
+
+
+.card, .info {
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    row-gap: 1.5rem;
+    max-width: 24rem;
+    padding: 1.5rem;
+    margin: 1rem;
+    background-color: var(--white);
+    border-radius: 1.25rem;
+    box-shadow: 8px 8px var(--gray-950);
+}
+ß
+.card-item {
+    width: 100%;
+}
+
+.blog-img {
+    border-radius: 10px;
+}
+
+.info {
+    row-gap: 0.75rem;
+}
+
+.category, .description,.author-name, .published {
+    color: var(--gray-950);
+}
+
+.category{
+   background-color: var(--yellow);
+   padding: 4px 12px 4px;
+   border-radius: 0.25rem;
+   width: fit-content;
+}
+
+.description{
+   font-size: 1rem;
+   color: var(--gray-500);
+}
+
+.title {
+    font-size: 1.5rem;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    column-gap: 0.75rem;
+}
+
+.author-img{
+    width: 2rem;
+    height: 2rem;
+}
+
+
+.title:hover {
+    color: var(--yellow);
+    cursor: pointer;
+}
+

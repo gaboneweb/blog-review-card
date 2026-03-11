@@ -60,6 +60,7 @@ main {
     row-gap: 1.5rem;
     padding: 1.5rem;
     background-color: var(--white);
+    border: 1px solid var(--gray-950);
     border-radius: 1.25rem;
     box-shadow: 8px 8px var(--gray-950);
 }
